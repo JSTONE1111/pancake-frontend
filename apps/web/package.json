@@ -113,7 +113,7 @@
     "lightweight-charts": "^4.0.1",
     "local-storage": "^2.0.0",
     "localforage": "^1.10.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lottie-react": "^2.4.0",
     "next": "catalog:",
     "next-seo": "^5.15.0",

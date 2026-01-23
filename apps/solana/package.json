@@ -34,7 +34,7 @@
     "@vanilla-extract/css": "^1.13.0",
     "clsx": "^1.2.1",
     "jotai": "^2.4.3",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "next": "catalog:",
     "next-seo": "^5.15.0",
     "next-themes": "^0.2.1",
