@@ -53,7 +53,7 @@
     "@pancakeswap/routing-sdk-addon-v2": "workspace:*",
     "@pancakeswap/routing-sdk-addon-v3": "workspace:*",
     "@pancakeswap/tsconfig": "workspace:*",
-    "tsup": "^6.7.0",
+    "tsup": "^8.3.5",
     "viem": "catalog:"
   },
   "exports": {

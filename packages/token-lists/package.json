@@ -13,7 +13,7 @@
   "dependencies": {
     "@pancakeswap/swap-sdk-core": "workspace:*",
     "ajv": "^6.12.3",
-    "lodash": "^4.17.21"
+    "lodash": "^4.17.23"
   },
   "peerDependencies": {
     "@reduxjs/toolkit": "^1.9.1",
@@ -28,7 +28,7 @@
     "jotai": "^2.4.3",
     "localforage": "^1.10.0",
     "react": "^18.2.0",
-    "tsup": "^6.7.0"
+    "tsup": "^8.3.5"
   },
   "exports": {
     ".": {

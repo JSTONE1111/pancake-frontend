@@ -33,7 +33,7 @@
     "@pancakeswap/tsconfig": "workspace:*",
     "@pancakeswap/utils": "workspace:*",
     "@pancakeswap/sdk": "workspace:*",
-    "tsup": "^6.7.0",
+    "tsup": "^8.3.5",
     "viem": "catalog:"
   },
   "exports": {
