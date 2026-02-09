@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@pancakeswap/tsconfig": "workspace:*",
-    "tsup": "^6.7.0"
+    "tsup": "^8.3.5"
   },
   "exports": {
     "./package.json": "./package.json",

@@ -10,7 +10,7 @@
   "scripts": {},
   "dependencies": {
     "tslib": "^2.2.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "react": "^18.2.0"
   },
   "devDependencies": {

@@ -21,14 +21,14 @@
     "@pancakeswap/token-lists": "workspace:*",
     "@pancakeswap/tokens": "workspace:*",
     "bignumber.js": "^9.0.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "viem": "catalog:"
   },
   "devDependencies": {
     "@pancakeswap/tsconfig": "workspace:*",
     "@pancakeswap/utils": "workspace:*",
     "@types/lodash": "^4.14.168",
-    "tsup": "^6.7.0"
+    "tsup": "^8.3.5"
   },
   "exports": {
     "./package.json": "./package.json",
